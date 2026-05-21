@@ -1,0 +1,8 @@
+import 'package:functions_example/functions_example.dart';
+import 'package:test/test.dart';
+
+void main() {
+  test('calculate', () {
+    expect(calculate(), 42);
+  });
+}
